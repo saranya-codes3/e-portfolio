@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saranya Mani Bala | Dreamer · Creator · Artist · Entrepreneur</title>
+  <meta name="description" content="Official e-portfolio of Saranya Mani Bala Dontu — content creator behind Yanila Diaries, sketch artist, aspiring author, and young entrepreneur.">
+  <meta property="og:title" content="Saranya Mani Bala | E-Portfolio">
+  <meta property="og:description" content="Dreamer · Creator · Artist · Entrepreneur">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Aurora Background -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <div class="aurora aurora-4"></div>
+  </div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" id="nav-logo">
+        S<span class="logo-dot">.</span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link" id="nav-about">About</a>
+        <a href="#creative" class="nav-link" id="nav-creative">Creative</a>
+        <a href="#gallery" class="nav-link" id="nav-gallery">Gallery</a>
+        <a href="#connect" class="nav-link nav-cta" id="nav-connect">Let's Connect</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about" class="mobile-link" id="mob-about">About</a>
+    <a href="#creative" class="mobile-link" id="mob-creative">Creative</a>
+    <a href="#gallery" class="mobile-link" id="mob-gallery">Gallery</a>
+    <a href="#connect" class="mobile-link" id="mob-connect">Let's Connect</a>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Available for Collaborations</span>
+      </div>
+      <h1 class="hero-name" id="hero-name">
+        <span class="name-first">Saranya</span>
+        <span class="name-last">Mani Bala</span>
+      </h1>
+      <div class="hero-roles" id="hero-roles">
+        <span class="role active" id="role-0">Dreamer</span>
+        <span class="role" id="role-1">Creator</span>
+        <span class="role" id="role-2">Artist</span>
+        <span class="role" id="role-3">Entrepreneur</span>
+      </div>
+      <p class="hero-tagline" id="hero-tagline">
+        Romanticizing the journey, one sketch, story, and frame at a time.
+      </p>
+      <div class="hero-actions" id="hero-actions">
+        <a href="#creative" class="btn-primary" id="btn-explore">Explore My World</a>
+        <a href="#connect" class="btn-ghost" id="btn-connect">Say Hello 👋</a>
+      </div>
+      <div class="hero-scroll" id="hero-scroll">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+    <!-- Floating Tags -->
+    <div class="floating-tags" aria-hidden="true">
+      <div class="ftag ftag-1">✏️ Sketch Artist</div>
+      <div class="ftag ftag-2">📹 Yanila Diaries</div>
+      <div class="ftag ftag-3">📖 Aspiring Author</div>
+      <div class="ftag ftag-4">💡 Entrepreneur</div>
+      <div class="ftag ftag-5">🌸 Content Creator</div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Visual Card -->
+        <div class="about-visual" id="about-visual">
+          <div class="profile-card">
+            <div class="profile-img-wrap">
+              <img src="../antigravity/assets/saranya_portrait.png" alt="Saranya Mani Bala" class="profile-img" id="profile-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+              <div class="profile-img-fallback" style="display:none;">
+                <span>SMB</span>
+              </div>
+              <div class="profile-ring ring-1"></div>
+              <div class="profile-ring ring-2"></div>
+            </div>
+            <div class="profile-info">
+              <h3 class="profile-name">Saranya Mani Bala</h3>
+              <p class="profile-role">Creator · Artist · Author</p>
+              <div class="profile-stats">
+                <div class="stat">
+                  <span class="stat-num" data-target="4">0</span>
+                  <span class="stat-label">Creative<br>Roles</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                  <span class="stat-num" data-target="1">0</span>
+                  <span class="stat-label">YouTube<br>Channel</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                  <span class="stat-num" data-target="3">0</span>
+                  <span class="stat-label">Sketch<br>Series</span>
+                </div>
+              </div>
+            </div>
+            <div class="profile-tag">
+              <span>✨ Dream Big. Act Bigger.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- About Text -->
+        <div class="about-content" id="about-content">
+          <div class="section-label">Who I Am</div>
+          <h2 class="about-heading">
+            Making Memories,<br>
+            <em class="text-italic-gradient">Designing My Destiny.</em>
+          </h2>
+          <p class="about-body">
+            Hi! I'm <strong>Saranya</strong> — a passionate teenager who believes fiercely in growth, confidence, and turning aspirations into reality. I love expressing myself through visual content, stories, and sketches that capture the beauty of everyday life.
+          </p>
+          <blockquote class="about-quote">
+            "Your life is a canvas, and you hold the brush. Paint your main character story."
+          </blockquote>
+          <p class="about-body">
+            Whether I'm curating lifestyle vlogs on my YouTube channel <strong>Yanila Diaries</strong>, working on an upcoming book, sketching portraits in my study, or mapping out creative business ventures — I thrive on exploration, aesthetics, and building independent dreams.
+          </p>
+          <div class="about-chips">
+            <span class="chip">✏️ Pencil Shading</span>
+            <span class="chip">📹 Video Storytelling</span>
+            <span class="chip">📝 Creative Writing</span>
+            <span class="chip">🎨 Aesthetic Curation</span>
+            <span class="chip">🚀 Personal Branding</span>
+            <span class="chip">🌱 Self-Growth</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENERGY METERS / TRAITS -->
+  <section class="traits-section section" id="traits">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Core Energies</div>
+        <h2 class="section-title">The <span class="gradient-text">Vibe Check</span></h2>
+        <p class="section-subtitle">A quick snapshot of my personality, values, and what drives me every single day.</p>
+      </div>
+
+      <div class="traits-grid">
+        <div class="trait-meters glass-card" id="trait-meters">
+          <h3 class="meter-title">Energy Levels</h3>
+          <div class="meter-list">
+            <div class="meter-item">
+              <div class="meter-header">
+                <span class="meter-label">Creative Vision & Ideation</span>
+                <span class="meter-val">98%</span>
+              </div>
+              <div class="meter-track"><div class="meter-fill" data-w="98"></div></div>
+            </div>
+            <div class="meter-item">
+              <div class="meter-header">
+                <span class="meter-label">Growth & Self-Improvement</span>
+                <span class="meter-val">95%</span>
+              </div>
+              <div class="meter-track"><div class="meter-fill" data-w="95"></div></div>
+            </div>
+            <div class="meter-item">
+              <div class="meter-header">
+                <span class="meter-label">Aesthetic Curation</span>
+                <span class="meter-val">100%</span>
+              </div>
+              <div class="meter-track"><div class="meter-fill" data-w="100"></div></div>
+            </div>
+            <div class="meter-item">
+              <div class="meter-header">
+                <span class="meter-label">Confidence & Mindset</span>
+                <span class="meter-val">90%</span>
+              </div>
+              <div class="meter-track"><div class="meter-fill" data-w="90"></div></div>
+            </div>
+            <div class="meter-item">
+              <div class="meter-header">
+                <span class="meter-label">Storytelling & Writing</span>
+                <span class="meter-val">92%</span>
+              </div>
+              <div class="meter-track"><div class="meter-fill" data-w="92"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trait-cards">
+          <div class="trait-card glass-card" id="tc-1">
+            <div class="tc-icon">⚡</div>
+            <h4>The Dreamer-Doer</h4>
+            <p>I don't just write wish lists. I map action steps and manifest them into reality, one goal at a time.</p>
+          </div>
+          <div class="trait-card glass-card" id="tc-2">
+            <div class="tc-icon">👁️</div>
+            <h4>Curated Details</h4>
+            <p>Every vlog thumbnail, sketch shade, and word is intentionally chosen with care and precision.</p>
+          </div>
+          <div class="trait-card glass-card" id="tc-3">
+            <div class="tc-icon">👑</div>
+            <h4>Main Character Energy</h4>
+            <p>Embracing confidence and self-worth while inspiring others to write their own bold stories.</p>
+          </div>
+          <div class="trait-card glass-card" id="tc-4">
+            <div class="tc-icon">🌱</div>
+            <h4>Growth First</h4>
+            <p>Every experience is a lesson carefully designed to make me wiser, stronger, and bolder.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATIVE SUITE -->
+  <section class="creative-section section" id="creative">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">What I Do</div>
+        <h2 class="section-title">Creative <span class="gradient-text">Universe</span></h2>
+        <p class="section-subtitle">Dive into the different dimensions of my creative journey and what makes me tick.</p>
+      </div>
+
+      <!-- Tab Navigation -->
+      <div class="tab-nav" id="tab-nav">
+        <button class="tab-pill active" data-tab="creator" id="tab-creator">📹 Content Creator</button>
+        <button class="tab-pill" data-tab="artist" id="tab-artist">🎨 Sketch Artist</button>
+        <button class="tab-pill" data-tab="author" id="tab-author">📖 Aspiring Author</button>
+        <button class="tab-pill" data-tab="entrepreneur" id="tab-entrepreneur">💡 Entrepreneur</button>
+      </div>
+
+      <!-- Tab Panels -->
+      <div class="tab-panels">
+
+        <!-- Creator Panel -->
+        <div class="tab-panel active glass-card" id="panel-creator">
+          <div class="panel-layout">
+            <div class="panel-info">
+              <div class="panel-eyebrow">ON YOUTUBE</div>
+              <h3 class="panel-title">Yanila Diaries</h3>
+              <p class="panel-body">Through my YouTube channel, I invite a community of dreamers into my daily lifestyle. It is my creative outlet for vlogs, self-care, fitness motivation, beauty, and visual storytelling with a warm, cinematic touch.</p>
+              <div class="panel-features">
+                <div class="pf-item">
+                  <div class="pf-dot"></div>
+                  <div>
+                    <strong>Aesthetic Vlogs</strong>
+                    <p>Travel, styling, and everyday moments filmed with cinematic, cozy vibes.</p>
+                  </div>
+                </div>
+                <div class="pf-item">
+                  <div class="pf-dot"></div>
+                  <div>
+                    <strong>Wellness & Fitness</strong>
+                    <p>Motivating routines, healthy hacks, and self-care rituals for teenagers.</p>
+                  </div>
+                </div>
+                <div class="pf-item">
+                  <div class="pf-dot"></div>
+                  <div>
+                    <strong>Beauty & Lifestyle</strong>
+                    <p>Authentic reviews, looks, and tips curated with an aesthetic eye.</p>
+                  </div>
+                </div>
+              </div>
+              <a href="https://youtube.com/" target="_blank" class="panel-cta" id="yt-link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Visit Yanila Diaries
+              </a>
+            </div>
+            <div class="panel-visual">
+              <div class="yt-card">
+                <div class="yt-thumb">
+                  <img src="../antigravity/assets/vlog_thumbnail.png" alt="Yanila Diaries Vlog" id="yt-thumb-img" onerror="this.style.display='none'">
+                  <div class="yt-overlay">
+                    <div class="yt-play"><svg viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></div>
+                  </div>
+                  <div class="yt-badge-label">
+                    <svg viewBox="0 0 24 24" fill="white" width="12"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                    YOUTUBE
+                  </div>
+                </div>
+                <div class="yt-meta">
+                  <div class="yt-channel-info">
+                    <div class="yt-avatar">Y</div>
+                    <div>
+                      <strong>Yanila Diaries</strong>
+                      <span>Lifestyle · Vlogs · Beauty</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artist Panel -->
+        <div class="tab-panel glass-card" id="panel-artist">
+          <div class="panel-layout">
+            <div class="panel-info">
+              <div class="panel-eyebrow">PENCIL & SHADOWS</div>
+              <h3 class="panel-title">Sketch Artist</h3>
+              <p class="panel-body">Drawing is where I unplug and truly focus. I enjoy sketching human portraits, natural landscapes, and fashion illustrations. Every line captures a memory, a mood, or a dream.</p>
+              <blockquote class="panel-quote">
+                "Art doesn't have to be perfect — it has to be true. I love pencil shading, charcoal sketches, and playing with light and shadows."
+              </blockquote>
+              <div class="art-styles">
+                <div class="art-style-chip">Graphite Portraits</div>
+                <div class="art-style-chip">Charcoal Studies</div>
+                <div class="art-style-chip">Pencil Landscapes</div>
+                <div class="art-style-chip">Fashion Illustrations</div>
+                <div class="art-style-chip">Minimalist Line Art</div>
+              </div>
+            </div>
+            <div class="panel-visual">
+              <div class="sketch-gallery">
+                <div class="sketch-slide active" id="sketch-0">
+                  <img src="../antigravity/assets/sketch1.png" alt="The Quiet Glance - Graphite Portrait" id="sketch-img-0">
+                  <div class="sketch-caption">
+                    <h4>The Quiet Glance</h4>
+                    <p>Graphite & Charcoal Portrait Study</p>
+                  </div>
+                </div>
+                <div class="sketch-slide" id="sketch-1">
+                  <img src="../antigravity/assets/sketch2.png" alt="Whispers of the Forest" id="sketch-img-1">
+                  <div class="sketch-caption">
+                    <h4>Whispers of the Forest</h4>
+                    <p>Pencil Landscape Sketching</p>
+                  </div>
+                </div>
+                <div class="sketch-slide" id="sketch-2">
+                  <img src="../antigravity/assets/sketch3.png" alt="Fashion & Silhouette" id="sketch-img-2">
+                  <div class="sketch-caption">
+                    <h4>Fashion & Silhouette</h4>
+                    <p>Minimalist Aesthetic Shade Sketch</p>
+                  </div>
+                </div>
+                <div class="sketch-controls">
+                  <button class="sk-btn" id="sk-prev" onclick="moveSketch(-1)">&#10094;</button>
+                  <div class="sk-dots">
+                    <span class="sk-dot active" data-i="0"></span>
+                    <span class="sk-dot" data-i="1"></span>
+                    <span class="sk-dot" data-i="2"></span>
+                  </div>
+                  <button class="sk-btn" id="sk-next" onclick="moveSketch(1)">&#10095;</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Author Panel -->
+        <div class="tab-panel glass-card" id="panel-author">
+          <div class="panel-layout">
+            <div class="panel-info">
+              <div class="panel-eyebrow">A NOVEL IN PROGRESS</div>
+              <h3 class="panel-title">Drafting Stories,<br>Chasing Chapters</h3>
+              <p class="panel-body">I believe words have a pulse of their own. Currently drafting stories that capture youth, self-discovery, romance, and the challenges of carving out your place in the world.</p>
+              <div class="manuscript-snippet">
+                <div class="ms-quote-icon">"</div>
+                <p>She realized that growing up wasn't about finding a map that was already written. It was about choosing a color, picking up a pen, and drawing her own path — even if her hands shook.</p>
+              </div>
+              <div class="writing-genres">
+                <span>Young Adult Fiction</span>
+                <span>Self-Discovery</span>
+                <span>Coming-of-Age</span>
+                <span>Romance</span>
+              </div>
+            </div>
+            <div class="panel-visual">
+              <div class="book-3d-wrap">
+                <div class="book-3d" id="book-3d">
+                  <div class="book-front">
+                    <div class="book-texture"></div>
+                    <div class="book-content">
+                      <span class="book-eyebrow">A Novel by</span>
+                      <h4 class="book-author-nm">Saranya<br>Mani Bala</h4>
+                      <div class="book-divider"></div>
+                      <h3 class="book-title-nm">Chasing<br>Chapters</h3>
+                      <div class="book-decoration">✦</div>
+                    </div>
+                  </div>
+                  <div class="book-spine"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Entrepreneur Panel -->
+        <div class="tab-panel glass-card" id="panel-entrepreneur">
+          <div class="panel-layout">
+            <div class="panel-info">
+              <div class="panel-eyebrow">BUILDING DREAMS</div>
+              <h3 class="panel-title">The Creative<br>Entrepreneur</h3>
+              <p class="panel-body">For me, business isn't just numbers — it is about creative expression, personal branding, and connecting with a community. I enjoy brainstorming product designs, analyzing social media algorithms, and crafting branding guidelines.</p>
+              <p class="panel-body" style="margin-top:0">I view entrepreneurship as the ultimate challenge: turning a small spark of an idea into a tangible project that impacts people's lifestyles.</p>
+            </div>
+            <div class="panel-visual">
+              <div class="biz-pillars">
+                <div class="biz-pillar" id="bp-1">
+                  <div class="bp-num">01</div>
+                  <h4>Branding & Identity</h4>
+                  <p>Creating visual identities that are cohesive, warm, and highly recognizable.</p>
+                </div>
+                <div class="biz-pillar" id="bp-2">
+                  <div class="bp-num">02</div>
+                  <h4>Community First</h4>
+                  <p>Building meaningful connections by providing genuine value and positivity.</p>
+                </div>
+                <div class="biz-pillar" id="bp-3">
+                  <div class="bp-num">03</div>
+                  <h4>Execution Focus</h4>
+                  <p>Rapid learning, testing, and continuous daily improvement in everything.</p>
+                </div>
+                <div class="biz-pillar" id="bp-4">
+                  <div class="bp-num">04</div>
+                  <h4>Vision Realized</h4>
+                  <p>Drafting project blueprints and executing them with focus and aesthetic flair.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY / VISION BOARD -->
+  <section class="gallery-section section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Aesthetic Grid</div>
+        <h2 class="section-title">The <span class="gradient-text">Vision Board</span></h2>
+        <p class="section-subtitle">A collection of moments, inspirations, travel dreams, fitness aesthetics, and lifestyle moods that define my journey.</p>
+      </div>
+      <div class="masonry-grid">
+        <div class="mg-item mg-tall" id="mg-1">
+          <img src="../antigravity/assets/vision_travel.png" alt="Wanderlust Archives" class="mg-img">
+          <div class="mg-overlay">
+            <span class="mg-tag">✈️ Travel</span>
+            <h4 class="mg-title">Wanderlust Archives</h4>
+          </div>
+        </div>
+        <div class="mg-item" id="mg-2">
+          <img src="../antigravity/assets/vision_beauty.png" alt="Self Care Details" class="mg-img">
+          <div class="mg-overlay">
+            <span class="mg-tag">💄 Beauty</span>
+            <h4 class="mg-title">Self Care Details</h4>
+          </div>
+        </div>
+        <div class="mg-item mg-wide" id="mg-3">
+          <img src="../antigravity/assets/vision_study.png" alt="Sunlit Writing Space" class="mg-img">
+          <div class="mg-overlay">
+            <span class="mg-tag">🌟 Creativity</span>
+            <h4 class="mg-title">Sunlit Writing Space</h4>
+          </div>
+        </div>
+        <div class="mg-item" id="mg-4">
+          <img src="../antigravity/assets/vision_fitness.png" alt="Morning Routines" class="mg-img">
+          <div class="mg-overlay">
+            <span class="mg-tag">🏃 Fitness</span>
+            <h4 class="mg-title">Morning Routines</h4>
+          </div>
+        </div>
+        <div class="mg-item mg-tall" id="mg-5">
+          <img src="../antigravity/assets/vision_sketching.png" alt="Graphite & Focus" class="mg-img">
+          <div class="mg-overlay">
+            <span class="mg-tag">✏️ Art</span>
+            <h4 class="mg-title">Graphite & Focus</h4>
+          </div>
+        </div>
+        <div class="mg-item" id="mg-6">
+          <img src="../antigravity/assets/vision_vlog.png" alt="Yanila Diaries BTS" class="mg-img">
+          <div class="mg-overlay">
+            <span class="mg-tag">📹 Vlogging</span>
+            <h4 class="mg-title">Yanila Diaries BTS</h4>
+          </div>
+        </div>
+        <div class="mg-item mg-wide" id="mg-7">
+          <img src="../antigravity/assets/vision_nature.png" alt="Golden Hour Whispers" class="mg-img">
+          <div class="mg-overlay">
+            <span class="mg-tag">🌅 Inspiration</span>
+            <h4 class="mg-title">Golden Hour Whispers</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANIFESTO / QUOTE -->
+  <section class="manifesto-section" id="manifesto">
+    <div class="container">
+      <div class="manifesto-wrap glass-card" id="manifesto-card">
+        <div class="mf-sparkles" aria-hidden="true">
+          <div class="mf-spark s1">✦</div>
+          <div class="mf-spark s2">✦</div>
+          <div class="mf-spark s3">✧</div>
+          <div class="mf-spark s4">✦</div>
+        </div>
+        <p class="mf-text">
+          Growth is a journey, not a destination. Let's chase our dreams, make beautiful memories, and paint our own main character arcs on this wild canvas of life.
+        </p>
+        <div class="mf-author">
+          <div class="mf-avatar">S</div>
+          <div>
+            <strong>Saranya Mani Bala</strong>
+            <span>Writer · Creator · Dreamer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONNECT SECTION -->
+  <section class="connect-section section" id="connect">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-subtitle">I'm always open to creative collaborations, brand partnerships, and new opportunities. Say hello!</p>
+      </div>
+      <div class="connect-grid">
+        <div class="connect-card glass-card" id="cc-linkedin">
+          <div class="cc-icon cc-icon-li">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </div>
+          <h4>LinkedIn</h4>
+          <p>Let's connect professionally</p>
+          <a href="https://www.linkedin.com/in/saranya-mani-bala-dontu-59514430b" target="_blank" class="cc-link" id="li-link">Connect →</a>
+        </div>
+        <div class="connect-card glass-card" id="cc-youtube">
+          <div class="cc-icon cc-icon-yt">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.508 9.388.508 9.388.508s7.518 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </div>
+          <h4>YouTube</h4>
+          <p>Watch Yanila Diaries</p>
+          <a href="https://youtube.com/" target="_blank" class="cc-link" id="yt-link-2">Subscribe →</a>
+        </div>
+        <div class="connect-card glass-card" id="cc-instagram">
+          <div class="cc-icon cc-icon-ig">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </div>
+          <h4>Instagram</h4>
+          <p>Follow the aesthetic journey</p>
+          <a href="https://instagram.com/" target="_blank" class="cc-link" id="ig-link">Follow →</a>
+        </div>
+        <div class="connect-card glass-card" id="cc-pinterest">
+          <div class="cc-icon cc-icon-pi">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.41 7.61 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.965 1.406-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.621 0 11.988-5.366 11.988-11.987C23.999 5.368 18.63 0 12.017 0z"/></svg>
+          </div>
+          <h4>Pinterest</h4>
+          <p>Explore my mood boards</p>
+          <a href="https://pinterest.com/" target="_blank" class="cc-link" id="pi-link">Explore →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">S<span>.</span></a>
+        <p>Saranya Mani Bala Dontu</p>
+        <span>Dreamer · Creator · Artist · Entrepreneur</span>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#creative">Creative</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#connect">Connect</a>
+      </div>
+      <div class="footer-bottom">
+        <p>Crafted with <span class="heart">❤</span> and main character energy &copy; 2026 · All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
